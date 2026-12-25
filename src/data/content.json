@@ -1,0 +1,1990 @@
+{
+  "slug": "flowcushion",
+  "siteId": "G04-flowcushion",
+  "brandName": "FlowCushion",
+  "designVariant": "swiss-clean",
+  "tagline": "Variable-Income Budget & Irregular Bills Planner",
+  "siteUrl": "https://flowcushion.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_7A8i2KQJYJXdH6Ea4uh0sb",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Variable-Income Monthly Budget Kit",
+  "productShortName": "Variable Income Budget Kit",
+  "serviceOnly": false,
+  "niche": "households managing variable income and irregular bills",
+  "hero": {
+    "eyebrow": "Budgeting for income that changes every month",
+    "titleHtml": "Variable income, fixed bills — <em>a baseline that still works.</em>",
+    "lead": "FlowCushion turns your lowest month, irregular bills and savings goals into a monthly baseline you can spend from — without pretending next month will be average.",
+    "primaryCta": "Try the free baseline calculator",
+    "secondaryCta": "Get the $19 budget kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for freelance and commission income",
+      "Spreadsheet kit works offline"
+    ],
+    "chip": "Made for irregular income households",
+    "badgeLabel": "Sample baseline",
+    "badgeValue": "$4,085",
+    "badgeNote": "safe monthly baseline · $360 flexible surplus",
+    "heroAlt": "Monthly budget worksheet, laptop and calendar on a bright kitchen table"
+  },
+  "seo": {
+    "homeTitle": "Variable Income Budget, Sinking Fund & Runway Calculators | FlowCushion",
+    "homeDescription": "Free budget calculators for variable income: conservative baseline budget, sinking funds for irregular bills, needs-wants-savings split and emergency runway — plus a $19 offline budget kit.",
+    "proKitTitle": "FlowCushion Variable-Income Monthly Budget Kit — $19 Offline Planner",
+    "proKitDescription": "Build a monthly budget that survives a slow month. Four linked worksheets for baseline income, irregular bill sinking funds, spending split and emergency runway. One-time $19.",
+    "guidesTitle": "Variable Income Budgeting & Sinking Fund Guides | FlowCushion",
+    "guidesDescription": "Practical guides for households with variable income: build a conservative baseline, fund irregular bills with sinking funds, split needs and wants, and protect an emergency runway."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to budget a changing income",
+    "title": "From “this month was good” to a plan that survives a slow one.",
+    "lead": "Average income is a comforting number that rarely arrives on time. FlowCushion starts from the month you can count on, sets aside the bills that do not arrive monthly, and shows what is genuinely safe to spend.",
+    "beforeTag": "Before FlowCushion",
+    "beforeTitle": "Good months feel rich, slow months feel broken.",
+    "beforeLead": "You budget from your best month, spend the surplus, then scramble when a commission lands late and the annual insurance bill arrives in the same week.",
+    "beforeItems": [
+      "A budget built on average income that never matches the actual month.",
+      "Irregular bills treated as emergencies because they were never funded monthly.",
+      "Savings and wants competing for the same leftover dollars.",
+      "No clear idea how many months the household could survive without income."
+    ],
+    "afterTag": "With FlowCushion",
+    "afterTitle": "A conservative baseline and a plan for the spikes.",
+    "afterLead": "You budget from a floor you can rely on, transfer a fixed amount to sinking funds on payday, and give every irregular bill a monthly home.",
+    "afterItems": [
+      "Baseline income set from the lowest realistic month, not the best one.",
+      "Irregular bills funded monthly instead of ambushing the checking account.",
+      "A needs-wants-savings split that keeps priorities visible.",
+      "An emergency runway number that tells you when to pause and rebuild."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Variable-Income Monthly Budget Workbook",
+        "description": "Four linked worksheets: Income Baseline, Sinking Funds, Monthly Budget Split and Emergency Runway.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Irregular Bills Starter List",
+        "description": "Common annual and irregular costs with due-month columns and monthly set-aside formulas.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Monthly Budget One-Pager",
+        "description": "A printable budget summary with baseline income, fixed costs, sinking funds and flexible spending.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Payday Flow Card",
+        "description": "A one-page checklist for splitting each payment into bills, sinking funds and savings.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Budget preview",
+    "title": "See the budget before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Variable-Income Monthly Budget Kit — built to be opened, understood and used on the next payday.",
+    "sideEyebrow": "Budget preview",
+    "sideTitle": "A calm plan for undependable income.",
+    "sideLead": "No more building next month's budget from your best month ever. Enter income, fixed costs, irregular bills and goals, and see what is safe to spend.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a CSV irregular-bills starter, a printable budget one-pager and a one-page payday flow card.",
+    "imageAlt": "Illustrated preview of the FlowCushion Variable-Income Monthly Budget Workbook with four worksheet tabs",
+    "tabs": [
+      {
+        "key": "income",
+        "label": "Income Baseline",
+        "sheetTitle": "Income_Baseline.xlsx · Rolling 6 months",
+        "columns": [
+          "Month",
+          "Received",
+          "Essentials",
+          "Savings",
+          "Surplus"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "October",
+            "$5,850",
+            "$3,250",
+            "$700",
+            "$1,900"
+          ],
+          [
+            "November",
+            "$4,300",
+            "$3,250",
+            "$500",
+            "$550"
+          ],
+          [
+            "December",
+            "$6,400",
+            "$3,420",
+            "$700",
+            "$2,280"
+          ],
+          [
+            "January",
+            "$3,900",
+            "$3,250",
+            "$500",
+            "$150"
+          ]
+        ],
+        "highlight": [
+          "Lowest month",
+          "$3,900",
+          "$3,250",
+          "$500",
+          "$150"
+        ],
+        "footer": "The baseline uses the lowest of the last six months less a 5% timing buffer.",
+        "pill": "Baseline $3,705"
+      },
+      {
+        "key": "bills",
+        "label": "Sinking Funds",
+        "sheetTitle": "Sinking_Funds.xlsx · Annual & irregular bills",
+        "columns": [
+          "Bill",
+          "Annual cost",
+          "Due",
+          "Monthly set-aside",
+          "Saved"
+        ],
+        "numericCols": [
+          1,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Home insurance",
+            "$1,800",
+            "August",
+            "$150",
+            "$900"
+          ],
+          [
+            "Property tax",
+            "$3,600",
+            "November",
+            "$300",
+            "$1,800"
+          ],
+          [
+            "Car registration",
+            "$450",
+            "April",
+            "$37.50",
+            "$225"
+          ],
+          [
+            "Holidays & gifts",
+            "$1,200",
+            "December",
+            "$100",
+            "$600"
+          ],
+          [
+            "Car repairs",
+            "$1,500",
+            "Ongoing",
+            "$125",
+            "$750"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "$8,550",
+          "—",
+          "$712.50",
+          "$4,275"
+        ],
+        "footer": "Each bill is divided by 12 so the due month never relies on a good month.",
+        "pill": "$712.50 / month"
+      },
+      {
+        "key": "split",
+        "label": "Budget Split",
+        "sheetTitle": "Budget_Split.xlsx · Baseline month",
+        "columns": [
+          "Category",
+          "Percent",
+          "Budget",
+          "Actual",
+          "Difference"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Needs",
+            "50%",
+            "$1,852.50",
+            "$1,790",
+            "+$62.50"
+          ],
+          [
+            "Wants",
+            "30%",
+            "$1,111.50",
+            "$1,240",
+            "-$128.50"
+          ],
+          [
+            "Savings & debt",
+            "20%",
+            "$741",
+            "$700",
+            "+$41"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "100%",
+          "$3,705",
+          "$3,730",
+          "-$25"
+        ],
+        "footer": "The 50/30/20 split is applied to the conservative baseline, not to the best month.",
+        "pill": "$741 savings"
+      },
+      {
+        "key": "runway",
+        "label": "Emergency Runway",
+        "sheetTitle": "Emergency_Runway.xlsx · What-if plan",
+        "columns": [
+          "Month",
+          "Cash reserve",
+          "Essentials",
+          "Optional",
+          "Runway"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Start",
+            "$14,000",
+            "$3,250",
+            "$650",
+            "3.6 mo"
+          ],
+          [
+            "Month 1",
+            "$10,100",
+            "$3,250",
+            "$650",
+            "2.6 mo"
+          ],
+          [
+            "Month 2",
+            "$6,200",
+            "$3,250",
+            "$650",
+            "1.6 mo"
+          ],
+          [
+            "Month 3",
+            "$2,300",
+            "$3,250",
+            "$650",
+            "0.6 mo"
+          ]
+        ],
+        "highlight": [
+          "Target 6 months",
+          "$23,400",
+          "$3,250",
+          "$650",
+          "6.0 mo"
+        ],
+        "footer": "Optional spending is included in the burn; trim it first in a long disruption.",
+        "pill": "3.6 months runway"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The irregular bills starter is a plain .csv and the one-pagers are PDFs. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-paycheck charges or hidden renewals. The free web calculators stay free, and your budget files are yours to keep and use offline."
+    },
+    {
+      "q": "Will it work if my income changes every month or is seasonal?",
+      "a": "Yes. The kit is built for variable, commission, freelance and seasonal income. It sets a conservative income baseline from your lower months, keeps a cash buffer for timing gaps and treats income above the baseline as surplus with a clear order of priorities."
+    },
+    {
+      "q": "How is it different from a normal monthly budget template?",
+      "a": "A normal template starts from one month's income and one list of bills. This kit starts from a rolling income baseline, gives every annual and irregular bill a monthly sinking-fund amount and shows what is safe to spend after those commitments are funded. It also tracks an emergency runway in months."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set up your baseline or sinking funds, email support and we will help you get the workbook running. A one-page payday flow card is included."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A calmer relationship with variable income.",
+    "lead": "Start with the free calculators. When you want a repeatable monthly plan for slow months and annual bills, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "FlowCushion Variable-Income Monthly Budget Kit",
+    "cardTitle": "A baseline, a bill plan and a runway in one file.",
+    "cardLead": "A complete offline budget system for variable-income households: rolling income baseline, sinking funds for irregular bills, needs-wants-savings split and emergency runway.",
+    "note": "No subscription. No per-paycheck fees. Works offline.",
+    "features": [
+      "4-tab Variable-Income Monthly Budget Workbook (.xlsx)",
+      "Irregular bills starter (.csv) with due-month columns",
+      "Rolling income baseline with timing buffer",
+      "Sinking-fund tracker with monthly set-asides and balances",
+      "Monthly budget split, emergency runway plan and printable one-pager (PDF)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Budget Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your household, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Variable Income Budget Kit",
+    "heroEyebrow": "FlowCushion Variable-Income Monthly Budget Kit",
+    "heroTitle": "Budget from a month you can count on.",
+    "heroLead": "Stop building the month around your best-ever income. Get one offline workbook that keeps a rolling baseline, irregular bill funds, spending split and emergency runway in sync — built for households with variable income.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-paycheck charges. 14-day money-back guarantee.",
+    "cta": "Get the Budget Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a rolling income baseline, a sinking-fund plan for annual bills, a monthly budget split and an emergency runway view.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from payday chaos to a monthly routine.",
+    "stepsLead": "Set up your baseline, bills and goals once. After that, each payment follows the same short checklist instead of a new spreadsheet.",
+    "steps": [
+      {
+        "title": "Set your baseline and buffer",
+        "description": "Enter your recent months, choose the lowest realistic month as your baseline and hold back a small timing buffer. The workbook shows what is safe to budget."
+      },
+      {
+        "title": "Fund irregular bills monthly",
+        "description": "Add annual insurance, taxes, gifts and repairs to the sinking-fund tab. Each bill gets a monthly set-aside and a running balance so the due month never relies on a good month."
+      },
+      {
+        "title": "Split the baseline and check the runway",
+        "description": "Apply your needs-wants-savings split to the baseline, track actual spending and review the emergency runway so you know when to pause optional commitments."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them every month.",
+    "compareEyebrow": "Free tools vs Budget Kit",
+    "compareTitle": "Free tools answer one question. The workbook carries the month.",
+    "compareLead": "The free web calculators stay free. The kit is for households that want one repeatable offline system for irregular income, annual bills, spending and runway.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Budget Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Starting point",
+        "Baseline calculator for one month",
+        "Rolling six-month income baseline with timing buffer"
+      ],
+      [
+        "Irregular bills",
+        "Sinking-fund calculator for one total",
+        "Sinking-fund tab with due months, monthly set-asides and balances"
+      ],
+      [
+        "Spending plan",
+        "Needs-wants-savings calculator",
+        "Monthly budget split with actual vs budget and differences"
+      ],
+      [
+        "Emergency plan",
+        "Runway calculator for one scenario",
+        "Runway worksheet with monthly depletion and target gap"
+      ],
+      [
+        "Payday routine",
+        "Not included",
+        "Payday flow card and printable monthly one-pager"
+      ],
+      [
+        "Annual view",
+        "Not included",
+        "Rolling baseline, funded bills and runway history in one file"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Budget kit questions",
+    "faqTitle": "A few things buyers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the kit?",
+        "a": "The main workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The irregular bills starter is a plain .csv, and the monthly one-pager and payday flow card are PDFs. No macros, add-ins or paid software are required."
+      },
+      {
+        "q": "Is the kit useful if my income is mostly steady with one or two slow months?",
+        "a": "Yes. You do not need extreme income swings to benefit. A single annual insurance bill, holiday season or slow quarter is enough to break a budget built on average income. The baseline and sinking-fund structure handles mild and extreme variability with the same worksheet."
+      },
+      {
+        "q": "How does the baseline work when I get a bonus or a big commission?",
+        "a": "The baseline stays at the conservative floor. Extra income is treated as surplus and allocated in a planned order: top up the cash buffer, fund sinking-fund shortfalls, pay down high-interest debt, add to the emergency runway, then allow a small guilt-free amount if the goals are on track."
+      },
+      {
+        "q": "Can I use the kit for a two-person household with different pay schedules?",
+        "a": "Yes. Combine household income in the baseline worksheet and list shared commitments once. For irregular pay schedules, use the lowest combined month or the lower earner's reliable income plus a conservative share of the variable income, then review the baseline after a full quarter of actuals."
+      },
+      {
+        "q": "How is the kit different from the free calculators?",
+        "a": "The free tools answer one question at a time. The kit keeps your six-month income history, baseline, sinking funds, monthly split and runway in one linked offline file, so a new month is a short update instead of a rebuild."
+      }
+    ],
+    "buyTitle": "Get the FlowCushion Variable-Income Monthly Budget Kit",
+    "buyLead": "Everything you need to budget from a conservative baseline, fund irregular bills and protect an emergency runway — without a monthly subscription or a fresh spreadsheet every payday.",
+    "buyBullets": [
+      "4-tab baseline, sinking fund, budget split and runway workbook (.xlsx)",
+      "Irregular bills starter (.csv) and two printable PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "baseline-budget-calculator",
+      "name": "Variable Income Baseline Budget Calculator",
+      "navLabel": "Baseline Budget Calculator",
+      "navHint": "Safe baseline and flexible surplus",
+      "cardTitle": "Variable Income Baseline Budget Calculator",
+      "cardDescription": "Start from your lowest realistic month and see fixed costs, savings, irregular bill funding and safe-to-spend cash.",
+      "cardCta": "Find your baseline",
+      "icon": "wallet",
+      "seoTitle": "Variable Income Baseline Budget Calculator (Free) | FlowCushion",
+      "seoDescription": "Free variable income budget calculator: use your lowest month as a baseline, apply a cash buffer, subtract fixed costs, debt, savings and irregular bills to find safe-to-spend.",
+      "eyebrow": "Free budget tool",
+      "heroTitle": "Variable Income Baseline Budget Calculator",
+      "heroLead": "Turn a changing income into a conservative baseline and a clear monthly surplus.",
+      "metaPills": [
+        "No sign-up",
+        "Baseline + buffer",
+        "Works on mobile"
+      ],
+      "intro": "Variable income makes an average-month budget unreliable. This calculator uses your lowest recent month as the baseline — or the average, if you prefer — applies a cash-flow buffer, then subtracts fixed costs, variable essentials, debt payments, savings and irregular bill funding. The result is what is genuinely safe to spend.",
+      "formulaTitle": "The baseline budget formula",
+      "formulaLead": "The baseline is the income you plan around. The buffer absorbs timing gaps. Everything else is a commitment you protect before flexible spending.",
+      "formulas": [
+        {
+          "label": "Baseline income",
+          "code": "Lowest month × 95% (conservative) or Average month",
+          "note": "Conservative mode uses your lowest recent month less a 5% timing buffer."
+        },
+        {
+          "label": "Cash buffer",
+          "code": "Baseline × Buffer % ÷ 100",
+          "note": "Covers payment timing gaps and small income surprises."
+        },
+        {
+          "label": "Essential commitments",
+          "code": "Fixed costs + Variable essentials + Debt payments",
+          "note": "Housing, utilities, food, transport, insurance, minimum debt payments."
+        },
+        {
+          "label": "Flexible surplus",
+          "code": "Baseline − Cash buffer − Essentials − Savings goal − Irregular bills",
+          "note": "What is left for optional spending without touching savings or bills."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Baseline income (conservative)",
+            "Lowest month × 95%",
+            "$4,300 × 0.95 = $4,085"
+          ],
+          [
+            "Cash buffer",
+            "$4,085 × 5%",
+            "$204.25"
+          ],
+          [
+            "Spendable income",
+            "$4,085 − $204.25",
+            "$3,880.75"
+          ],
+          [
+            "Essential commitments",
+            "$1,950 fixed + $600 variable + $320 debt",
+            "$2,870"
+          ],
+          [
+            "Committed savings",
+            "$400 savings + $250 irregular bills",
+            "$650"
+          ],
+          [
+            "Flexible surplus",
+            "$3,880.75 − $2,870 − $650",
+            "$360.75"
+          ],
+          [
+            "Savings rate",
+            "$650 ÷ $4,085 × 100",
+            "15.9%"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a baseline you can live with",
+      "steps": [
+        "Look at the last six to twelve months of actual take-home income, not the headline contract or best season.",
+        "Use your lowest month as the baseline for essential commitments, then treat extra income in better months as surplus to fund sinking funds and savings first.",
+        "Keep a 3–10% cash buffer for payment timing gaps, especially if clients pay late or commissions lag.",
+        "List fixed costs, variable essentials and minimum debt payments before setting a savings target.",
+        "Give every irregular bill a monthly set-aside so it stops competing with the current month."
+      ],
+      "notes": [
+        {
+          "heading": "Why average income is a risky budget base",
+          "body": "An average is made of high months and low months. If you budget from the average, the high months feel tight because you are saving the difference, and the low months feel like failure even when nothing went wrong. Budgeting from a conservative floor makes the low months predictable and turns the high months into a deliberate chance to fund irregular bills and savings."
+        },
+        {
+          "heading": "What to do with a surplus month",
+          "body": "A surplus month is not a licence to upgrade every category. Treat the extra as a short list: top up the cash buffer, fund the next sinking-fund shortfall, pay down high-interest debt or add to the emergency runway. Once those are on track, a small share can be guilt-free spending. The goal is to repeat the same priorities in every good month, not to reinvent the plan each time income surprises you."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I budget from my average or my lowest month?",
+          "a": "Budget essential commitments from your lowest realistic month so they are covered even in a slow month. Use the average only to plan longer-term goals such as annual savings or debt payoff, and treat income above the baseline as surplus with a set order of priorities."
+        },
+        {
+          "q": "What is a cash-flow buffer?",
+          "a": "It is a small share of the baseline held back to cover timing gaps, such as rent leaving before a client payment clears. A 3–10% buffer is common, depending on how irregular the timing is. It is not the emergency fund; it is a working cushion inside the monthly plan."
+        },
+        {
+          "q": "How do irregular bills fit into a monthly budget?",
+          "a": "Divide each annual or irregular bill by twelve and treat that amount as a monthly commitment. The sinking-fund calculator handles a whole list, and the budget kit keeps due months and running balances together so the money is there when the bill arrives."
+        }
+      ],
+      "calc": {
+        "title": "Variable Income Baseline Budget Calculator",
+        "subtitle": "Conservative baseline, buffer and safe-to-spend.",
+        "kicker": "Monthly surplus",
+        "note": "Conservative mode uses the lowest month less a 5% timing buffer. Essentials include fixed costs, variable essentials and debt payments.",
+        "presets": [
+          {
+            "key": "freelance-designer",
+            "label": "Freelance designer",
+            "values": {
+              "bestMonthIncome": 6800,
+              "worstMonthIncome": 4300,
+              "averageMonthIncome": 5400,
+              "fixedExpenses": 1950,
+              "variableEssentials": 600,
+              "debtPayments": 320,
+              "savingsTargetMonthly": 400,
+              "irregularSetAside": 250,
+              "bufferPct": 5,
+              "useWorstCase": true
+            }
+          },
+          {
+            "key": "commission-sales",
+            "label": "Commission sales",
+            "values": {
+              "bestMonthIncome": 8200,
+              "worstMonthIncome": 4600,
+              "averageMonthIncome": 6100,
+              "fixedExpenses": 2450,
+              "variableEssentials": 700,
+              "debtPayments": 550,
+              "savingsTargetMonthly": 500,
+              "irregularSetAside": 300,
+              "bufferPct": 8,
+              "useWorstCase": true
+            }
+          },
+          {
+            "key": "seasonal-tourism",
+            "label": "Seasonal tourism income",
+            "values": {
+              "bestMonthIncome": 6400,
+              "worstMonthIncome": 3100,
+              "averageMonthIncome": 4500,
+              "fixedExpenses": 1750,
+              "variableEssentials": 520,
+              "debtPayments": 260,
+              "savingsTargetMonthly": 300,
+              "irregularSetAside": 200,
+              "bufferPct": 10,
+              "useWorstCase": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "bestMonthIncome",
+            "label": "Best month income",
+            "type": "number",
+            "default": 6800,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "worstMonthIncome",
+            "label": "Lowest month income",
+            "type": "number",
+            "default": 4300,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "averageMonthIncome",
+            "label": "Average month income",
+            "type": "number",
+            "default": 5400,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "fixedExpenses",
+            "label": "Fixed expenses",
+            "type": "number",
+            "default": 1950,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Housing, utilities, insurance, subscriptions"
+          },
+          {
+            "key": "variableEssentials",
+            "label": "Variable essentials",
+            "type": "number",
+            "default": 600,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Food, transport, basic household"
+          },
+          {
+            "key": "debtPayments",
+            "label": "Debt payments",
+            "type": "number",
+            "default": 320,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Minimum loan and card payments"
+          },
+          {
+            "key": "savingsTargetMonthly",
+            "label": "Monthly savings goal",
+            "type": "number",
+            "default": 400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "irregularSetAside",
+            "label": "Irregular bill set-aside",
+            "type": "number",
+            "default": 250,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Annual insurance, taxes, gifts, repairs"
+          },
+          {
+            "key": "bufferPct",
+            "label": "Cash buffer",
+            "type": "range",
+            "default": 5,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "useWorstCase",
+            "label": "Use the lowest month as baseline",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Conservative. Uncheck to plan from the average month instead."
+          }
+        ],
+        "compute": "var worst=Math.max(0,Number(v.worstMonthIncome)),avg=Math.max(0,Number(v.averageMonthIncome));var baseline=v.useWorstCase?worst*0.95:avg;var bufferPct=Math.max(0,Number(v.bufferPct));var buffer=baseline*bufferPct/100;var spendable=baseline-buffer;var fixed=Math.max(0,Number(v.fixedExpenses)),variable=Math.max(0,Number(v.variableEssentials)),debt=Math.max(0,Number(v.debtPayments));var essentials=fixed+variable+debt;var savings=Math.max(0,Number(v.savingsTargetMonthly));var irregular=Math.max(0,Number(v.irregularSetAside));var flexLeft=spendable-essentials-savings-irregular;var savingsRate=baseline>0?(savings+irregular)/baseline*100:0;var worstShortfall=worst-essentials-savings-irregular;return {monthlySurplus:flexLeft,baselineIncome:baseline,essentialTotal:essentials,savingsRate:savingsRate,bufferAmount:buffer,spendableIncome:spendable,committedSavings:savings+irregular,worstShortfall:worstShortfall};",
+        "results": [
+          {
+            "key": "monthlySurplus",
+            "label": "Flexible surplus",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Left for flexible spending after commitments"
+          },
+          {
+            "key": "baselineIncome",
+            "label": "Baseline income",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Income the plan is built around"
+          },
+          {
+            "key": "essentialTotal",
+            "label": "Essential commitments",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Fixed costs, variable essentials and debt"
+          },
+          {
+            "key": "savingsRate",
+            "label": "Savings rate",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Savings and irregular bill funding as a share of baseline"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "bufferAmount",
+            "label": "Cash buffer",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "spendableIncome",
+            "label": "Spendable income",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "essentialTotal",
+            "label": "Essential commitments",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "committedSavings",
+            "label": "Savings + irregular bills",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "monthlySurplus",
+            "label": "Flexible surplus",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "worstShortfall",
+            "label": "Lowest-month margin",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.worstShortfall < 0",
+            "level": "warn",
+            "text": "Even your lowest month does not cover essentials, savings and irregular bills. Reduce fixed commitments or raise the baseline with a small side income before relying on the plan."
+          },
+          {
+            "when": "v.useWorstCase && v.bestMonthIncome > 0 && v.worstMonthIncome > 0 && (v.bestMonthIncome - v.worstMonthIncome) / v.bestMonthIncome > 0.35",
+            "level": "info",
+            "text": "Income varies by more than 35% between your best and lowest months. A larger cash buffer and a funded sinking account will matter more than a tight variable budget."
+          },
+          {
+            "when": "m.monthlySurplus > 0",
+            "level": "ok",
+            "text": "The plan leaves a positive flexible surplus. Decide in advance where extra income in a good month goes: buffer, sinking funds, debt or savings."
+          },
+          {
+            "when": "v.useWorstCase === false",
+            "level": "info",
+            "text": "You are budgeting from average income. If a slow month arrives, essentials may need to come from the cash buffer or savings."
+          }
+        ],
+        "copy": {
+          "title": "FLOWCUSHION — MONTHLY BASELINE",
+          "lines": [
+            "Best month: {bestMonthIncome} · lowest month: {worstMonthIncome} · average: {averageMonthIncome}",
+            "Baseline used: {baselineIncome} (conservative mode: {useWorstCase})",
+            "Cash buffer ({bufferPct}%): {bufferAmount}",
+            "Spendable income: {spendableIncome}",
+            "Essential commitments: {essentialTotal}",
+            "Savings + irregular bills: {committedSavings}",
+            "Flexible surplus: {monthlySurplus}",
+            "Savings rate: {savingsRate}%"
+          ],
+          "footer": "A planning baseline, not a guarantee. Review it each month against actual income and bills."
+        }
+      }
+    },
+    {
+      "slug": "sinking-fund-calculator",
+      "name": "Irregular & Annual Bills Sinking-Fund Calculator",
+      "navLabel": "Sinking Fund Calculator",
+      "navHint": "Annual bills into monthly set-asides",
+      "cardTitle": "Irregular & Annual Bills Sinking-Fund Calculator",
+      "cardDescription": "Turn annual insurance, taxes, gifts and repairs into a monthly sinking-fund amount with a due-date horizon.",
+      "cardCta": "Fund your bills",
+      "icon": "calendar",
+      "seoTitle": "Irregular & Annual Bills Sinking-Fund Calculator (Free) | FlowCushion",
+      "seoDescription": "Free sinking fund calculator for annual and irregular bills: add insurance, taxes, repairs and gifts, set a savings horizon and see the monthly set-aside and funded percentage.",
+      "eyebrow": "Free sinking-fund tool",
+      "heroTitle": "Irregular & Annual Bills Sinking-Fund Calculator",
+      "heroLead": "Give every once-a-year bill a monthly home before it arrives.",
+      "metaPills": [
+        "No sign-up",
+        "Annual bills",
+        "Works on mobile"
+      ],
+      "intro": "Annual bills feel like surprises only because they are not in the monthly plan. This calculator adds your irregular costs, compares the steady monthly amount with the amount needed to hit a funding horizon and shows how much of the total is already saved.",
+      "formulaTitle": "The sinking-fund formula",
+      "formulaLead": "A sinking fund is a named savings balance for a known future cost. The monthly amount is the goal divided by the time you have to fund it.",
+      "formulas": [
+        {
+          "label": "Annual bill total",
+          "code": "Sum of each irregular bill for the year",
+          "note": "Include insurance, property tax, registrations, gifts, repairs and medical deductibles."
+        },
+        {
+          "label": "Steady monthly set-aside",
+          "code": "Annual bill total ÷ 12",
+          "note": "The long-run monthly amount that keeps the fund level."
+        },
+        {
+          "label": "Goal gap",
+          "code": "max(0, Annual bill total − Already saved)",
+          "note": "What still needs to be funded."
+        },
+        {
+          "label": "Horizon monthly amount",
+          "code": "Gap × Monthly rate ÷ ((1 + Monthly rate)^Months − 1)",
+          "note": "If you enter a savings rate, the plan uses a future-value annuity formula; at 0% it is simply Gap ÷ Months."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Home insurance",
+            "$1,800 / year",
+            "$150 / month"
+          ],
+          [
+            "Property tax",
+            "$3,600 / year",
+            "$300 / month"
+          ],
+          [
+            "Car registration",
+            "$450 / year",
+            "$37.50 / month"
+          ],
+          [
+            "Holidays & gifts",
+            "$1,200 / year",
+            "$100 / month"
+          ],
+          [
+            "Car repairs",
+            "$1,500 / year",
+            "$125 / month"
+          ],
+          [
+            "Annual total",
+            "$8,550",
+            "$712.50 / month"
+          ],
+          [
+            "Already saved",
+            "$2,100",
+            "Funded 24.6%"
+          ],
+          [
+            "Horizon plan",
+            "$6,450 gap over 12 months at 3%",
+            "About $530 / month"
+          ]
+        ]
+      },
+      "howToTitle": "How to set up sinking funds that actually get funded",
+      "steps": [
+        "List every annual and irregular bill you expect in the next twelve months, including the ones that never feel like bills.",
+        "Divide each bill by twelve to get its steady monthly set-aside.",
+        "Add the monthly amounts to find the total transfer you need for all sinking funds.",
+        "Open a separate savings account or a labeled sub-account, and transfer the total on payday before flexible spending.",
+        "When a bill is paid, deduct it from the fund balance and keep the monthly transfer running for next year."
+      ],
+      "notes": [
+        {
+          "heading": "Why annual bills feel bigger than they are",
+          "body": "A $1,800 insurance premium is a large bill when it lands in one month, but only $150 when it is spread across a year. The bill has not changed; the timing has. Sinking funds change the timing so a known annual cost does not compete with groceries, rent or savings in the month it arrives."
+        },
+        {
+          "heading": "Sinking fund or emergency fund?",
+          "body": "A sinking fund is for a known future cost with a reasonably predictable amount, such as insurance, registration or holiday gifts. An emergency fund is for an unknown event such as job loss, a medical bill or a major repair. Both belong in accessible savings, but they serve different purposes and should be tracked separately so a planned bill does not eat the emergency cushion."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a sinking fund?",
+          "a": "A sinking fund is money set aside in a named account for a known future expense, such as car insurance or holiday gifts. Dividing the annual cost by twelve gives a monthly amount that keeps the fund ready when the bill arrives."
+        },
+        {
+          "q": "Should I use a separate account for each bill?",
+          "a": "You can keep one savings account with a simple ledger showing the balance for each bill, or use separate sub-accounts if your bank offers them. The important part is that the money is labeled and not counted as everyday spending money."
+        },
+        {
+          "q": "Should I include interest in the plan?",
+          "a": "Include it only if the money will actually sit in an interest-bearing account for the full horizon. At low rates the effect is small, and treating the plan as interest-free is a conservative default. The calculator lets you set the rate to zero."
+        }
+      ],
+      "calc": {
+        "title": "Irregular & Annual Bills Sinking-Fund Calculator",
+        "subtitle": "Annual bills divided into monthly set-asides and a horizon plan.",
+        "kicker": "Monthly set-aside",
+        "note": "The steady monthly amount keeps the fund level over the year. The horizon amount funds the remaining gap by your chosen date.",
+        "presets": [
+          {
+            "key": "homeowner-bills",
+            "label": "Homeowner annual bills",
+            "values": {
+              "insuranceAnnual": 1800,
+              "propertyTaxAnnual": 3600,
+              "carRegistrationAnnual": 450,
+              "holidayGiftsAnnual": 1200,
+              "carRepairsAnnual": 1500,
+              "medicalDeductibleAnnual": 0,
+              "otherIrregularAnnual": 0,
+              "alreadySaved": 2100,
+              "planMonths": 12,
+              "interestPct": 3,
+              "roundUp": true
+            }
+          },
+          {
+            "key": "renter-bills",
+            "label": "Renter & car costs",
+            "values": {
+              "insuranceAnnual": 420,
+              "propertyTaxAnnual": 0,
+              "carRegistrationAnnual": 450,
+              "holidayGiftsAnnual": 900,
+              "carRepairsAnnual": 1200,
+              "medicalDeductibleAnnual": 1500,
+              "otherIrregularAnnual": 400,
+              "alreadySaved": 800,
+              "planMonths": 10,
+              "interestPct": 2,
+              "roundUp": true
+            }
+          },
+          {
+            "key": "car-and-holiday",
+            "label": "Car + holiday fund",
+            "values": {
+              "insuranceAnnual": 1400,
+              "propertyTaxAnnual": 0,
+              "carRegistrationAnnual": 300,
+              "holidayGiftsAnnual": 1500,
+              "carRepairsAnnual": 2000,
+              "medicalDeductibleAnnual": 0,
+              "otherIrregularAnnual": 0,
+              "alreadySaved": 500,
+              "planMonths": 8,
+              "interestPct": 1.5,
+              "roundUp": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "insuranceAnnual",
+            "label": "Insurance / year",
+            "type": "number",
+            "default": 1800,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "propertyTaxAnnual",
+            "label": "Property tax / year",
+            "type": "number",
+            "default": 3600,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "carRegistrationAnnual",
+            "label": "Car registration / year",
+            "type": "number",
+            "default": 450,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "holidayGiftsAnnual",
+            "label": "Holidays & gifts / year",
+            "type": "number",
+            "default": 1200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "carRepairsAnnual",
+            "label": "Car repairs / year",
+            "type": "number",
+            "default": 1500,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "medicalDeductibleAnnual",
+            "label": "Medical deductible / year",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "otherIrregularAnnual",
+            "label": "Other irregular / year",
+            "type": "number",
+            "default": 0,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "alreadySaved",
+            "label": "Already saved",
+            "type": "number",
+            "default": 2100,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "planMonths",
+            "label": "Funding horizon",
+            "type": "number",
+            "default": 12,
+            "min": 1,
+            "max": 60,
+            "step": 1,
+            "unit": "mo"
+          },
+          {
+            "key": "interestPct",
+            "label": "Savings rate",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 8,
+            "step": 0.1,
+            "unit": "%",
+            "hint": "Optional annual interest on the sinking-fund account"
+          },
+          {
+            "key": "roundUp",
+            "label": "Round up to the nearest $10",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Makes the monthly transfer easy to automate."
+          }
+        ],
+        "compute": "var total=Math.max(0,Number(v.insuranceAnnual))+Math.max(0,Number(v.propertyTaxAnnual))+Math.max(0,Number(v.carRegistrationAnnual))+Math.max(0,Number(v.holidayGiftsAnnual))+Math.max(0,Number(v.carRepairsAnnual))+Math.max(0,Number(v.medicalDeductibleAnnual))+Math.max(0,Number(v.otherIrregularAnnual));var need=total/12;var saved=Math.max(0,Number(v.alreadySaved));var gap=Math.max(0,total-saved);var months=Math.max(1,Math.round(Number(v.planMonths)));var r=Math.max(0,Number(v.interestPct))/100/12;var raw=gap<=0?0:(r>0?gap*r/(Math.pow(1+r,months)-1):gap/months);var plan=v.roundUp&&raw>0?Math.ceil(raw/10)*10:raw;var funded=total>0?Math.min(100,saved/total*100):0;return {monthlyPlan:plan,monthlyNeed:need,fundedPct:funded,goalGap:gap,annualTotal:total,alreadySaved:saved,rawMonthly:raw,monthlySurplus:(saved>total?saved-total:0)};",
+        "results": [
+          {
+            "key": "monthlyPlan",
+            "label": "Horizon monthly amount",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Funds the remaining gap by your horizon"
+          },
+          {
+            "key": "monthlyNeed",
+            "label": "Steady monthly set-aside",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Annual bill total divided by twelve"
+          },
+          {
+            "key": "fundedPct",
+            "label": "Funded",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Already saved as a share of the annual total"
+          },
+          {
+            "key": "goalGap",
+            "label": "Goal gap",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Still needed for the annual bills"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "annualTotal",
+            "label": "Annual bill total",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "monthlyNeed",
+            "label": "Steady monthly set-aside",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "alreadySaved",
+            "label": "Already saved",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "goalGap",
+            "label": "Goal gap",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "rawMonthly",
+            "label": "Horizon amount before rounding",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "monthlyPlan",
+            "label": "Horizon amount to transfer",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.goalGap > 0 && m.monthlyPlan > m.monthlyNeed * 1.2",
+            "level": "warn",
+            "text": "The horizon plan asks for more than 20% above the steady monthly amount. A longer horizon or a smaller starting gap would smooth the cash flow."
+          },
+          {
+            "when": "m.fundedPct < 15",
+            "level": "warn",
+            "text": "Less than 15% of the annual total is funded. Start the monthly transfer now; small, automatic amounts beat a large catch-up later."
+          },
+          {
+            "when": "m.monthlySurplus > 0",
+            "level": "ok",
+            "text": "The fund already covers the full annual total. Recheck the amounts next year and move any excess to emergency savings or another goal."
+          },
+          {
+            "when": "m.goalGap <= 0",
+            "level": "ok",
+            "text": "The sinking fund is fully funded for these bills. Keep the monthly transfers going so next year's costs are covered too."
+          }
+        ],
+        "copy": {
+          "title": "FLOWCUSHION — SINKING FUND PLAN",
+          "lines": [
+            "Annual total: {annualTotal} · already saved: {alreadySaved} ({fundedPct}% funded)",
+            "Steady monthly set-aside: {monthlyNeed}",
+            "Goal gap: {goalGap} over {planMonths} months at {interestPct}%",
+            "Horizon monthly amount: {monthlyPlan}",
+            "Raw monthly amount before rounding: {rawMonthly}"
+          ],
+          "footer": "Keep sinking funds in a separate labeled account so the balances are not spent on everyday expenses."
+        }
+      }
+    },
+    {
+      "slug": "budget-split-calculator",
+      "name": "Needs-Wants-Savings Budget Split Tool",
+      "navLabel": "Budget Split Calculator",
+      "navHint": "50/30/20 on a real income",
+      "cardTitle": "Needs-Wants-Savings Budget Split Tool",
+      "cardDescription": "Apply a 50/30/20, 60/20/20, 70/20/10 or custom split to your actual income and check housing.",
+      "cardCta": "Split your income",
+      "icon": "scale",
+      "seoTitle": "Needs-Wants-Savings Budget Split Calculator (Free) | FlowCushion",
+      "seoDescription": "Free 50/30/20 budget calculator: split your monthly income into needs, wants and savings, compare housing costs and see whether your savings goal is realistic.",
+      "eyebrow": "Free budget-split tool",
+      "heroTitle": "Needs-Wants-Savings Budget Split Tool",
+      "heroLead": "Apply a simple budget rule to your real income and see where housing and savings land.",
+      "metaPills": [
+        "No sign-up",
+        "50/30/20 + custom",
+        "Works on mobile"
+      ],
+      "intro": "Percentage budget rules are a starting point, not a law. This calculator applies a 50/30/20, 60/20/20, 70/20/10 or custom split to your monthly income, then checks whether housing fits inside the needs share and whether savings reach your minimum target.",
+      "formulaTitle": "The budget-split formula",
+      "formulaLead": "Pick a rule or set your own percentages. The tool converts them into dollars and checks the two constraints that cause most budgets to fail: housing and savings.",
+      "formulas": [
+        {
+          "label": "Category budget",
+          "code": "Monthly income × Category % ÷ 100",
+          "note": "Needs cover essential living costs; wants cover optional spending; savings includes debt payoff above minimums."
+        },
+        {
+          "label": "Housing share",
+          "code": "Housing cost ÷ Monthly income × 100",
+          "note": "A common affordability guide is to keep housing at or below 30% of gross income."
+        },
+        {
+          "label": "Housing gap",
+          "code": "Housing cost − Needs budget",
+          "note": "If positive, housing alone exceeds the needs category and other essentials are competing for the remainder."
+        },
+        {
+          "label": "Annual savings",
+          "code": "Savings budget × 12",
+          "note": "Useful for comparing the plan with a savings goal or an emergency fund target."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Monthly income",
+            "Baseline take-home pay",
+            "$5,200"
+          ],
+          [
+            "Needs (50%)",
+            "$5,200 × 50%",
+            "$2,600"
+          ],
+          [
+            "Wants (30%)",
+            "$5,200 × 30%",
+            "$1,560"
+          ],
+          [
+            "Savings (20%)",
+            "$5,200 × 20%",
+            "$1,040"
+          ],
+          [
+            "Housing cost",
+            "Rent or mortgage + tax + insurance",
+            "$1,450"
+          ],
+          [
+            "Housing share",
+            "$1,450 ÷ $5,200",
+            "27.9%"
+          ],
+          [
+            "Annual savings",
+            "$1,040 × 12",
+            "$12,480"
+          ]
+        ]
+      },
+      "howToTitle": "How to choose a split that fits your life",
+      "steps": [
+        "Start with needs: housing, utilities, food, transport, insurance, minimum debt payments and essential childcare.",
+        "Pick a rule close to your situation: 50/30/20 for a balanced budget, 60/20/20 when housing is expensive, 70/20/10 when income is modest or debt payoff is urgent.",
+        "Check that housing fits inside the needs share; if it does not, adjust the rule or the housing line instead of pretending it fits.",
+        "Set a minimum monthly savings amount and compare it with the savings share; a percentage that produces less than your minimum is not a plan.",
+        "Review the split when income changes; fixed percentages should be recalculated on the new baseline, not left on last year's number."
+      ],
+      "notes": [
+        {
+          "heading": "Why 50/30/20 is a starting point, not a verdict",
+          "body": "The 50/30/20 rule is memorable and useful because it forces a conversation about wants versus needs. It is not a law. In a high-cost city, housing alone can consume 40% of income, and a 50% needs cap may be unrealistic. In a low-cost area with high income, a larger savings share may matter more. Use the rule as a default, then adjust with your eyes open."
+        },
+        {
+          "heading": "Savings includes more than a savings account",
+          "body": "In this split, savings covers money kept for the future: emergency fund contributions, retirement, sinking funds and debt payments above the minimum. Paying an extra $200 toward a credit card is saving, because it reduces future interest. Minimum debt payments belong in needs, while the extra amount can sit in savings."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What counts as a need versus a want?",
+          "a": "Needs are the costs required to keep housing, work, health and basic obligations running: rent or mortgage, utilities, groceries, transport to work, insurance, minimum debt payments and essential childcare. Wants are optional upgrades and entertainment. The line is personal, so be honest and consistent."
+        },
+        {
+          "q": "What if housing is more than 30% of my income?",
+          "a": "You are not alone, especially in expensive cities. The 50/30/20 split may need to become 60/20/20 or a custom split, and other needs may need trimming. The important number is whether the total plan still funds essentials, savings and irregular bills without relying on debt."
+        },
+        {
+          "q": "Should I apply the split to gross or take-home income?",
+          "a": "Use take-home income after taxes and mandatory deductions, because that is the money available to spend and save. If you are paid irregularly, apply the split to your conservative baseline, not your best month."
+        }
+      ],
+      "calc": {
+        "title": "Needs-Wants-Savings Budget Split Tool",
+        "subtitle": "A simple rule applied to your actual monthly income.",
+        "kicker": "Savings budget",
+        "note": "Percentages apply to the monthly income you enter. Housing is checked against the needs category.",
+        "presets": [
+          {
+            "key": "steady-salary",
+            "label": "Steady take-home pay",
+            "values": {
+              "monthlyIncome": 5200,
+              "method": "50-30-20",
+              "needsPct": 50,
+              "wantsPct": 30,
+              "housingCost": 1450,
+              "minimumSavings": 400,
+              "aggressiveSavings": false
+            }
+          },
+          {
+            "key": "tight-month",
+            "label": "Expensive housing",
+            "values": {
+              "monthlyIncome": 3900,
+              "method": "60-20-20",
+              "needsPct": 60,
+              "wantsPct": 20,
+              "housingCost": 1650,
+              "minimumSavings": 300,
+              "aggressiveSavings": false
+            }
+          },
+          {
+            "key": "debt-payoff",
+            "label": "Custom + extra savings",
+            "values": {
+              "monthlyIncome": 4800,
+              "method": "custom",
+              "needsPct": 55,
+              "wantsPct": 15,
+              "housingCost": 1320,
+              "minimumSavings": 700,
+              "aggressiveSavings": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "monthlyIncome",
+            "label": "Monthly take-home income",
+            "type": "number",
+            "default": 5200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "method",
+            "label": "Budget rule",
+            "type": "select",
+            "default": "50-30-20",
+            "options": [
+              {
+                "value": "50-30-20",
+                "label": "50 / 30 / 20 balanced"
+              },
+              {
+                "value": "60-20-20",
+                "label": "60 / 20 / 20 high housing"
+              },
+              {
+                "value": "70-20-10",
+                "label": "70 / 20 / 10 lean savings"
+              },
+              {
+                "value": "custom",
+                "label": "Custom percentages"
+              }
+            ]
+          },
+          {
+            "key": "needsPct",
+            "label": "Needs %",
+            "type": "range",
+            "default": 50,
+            "min": 20,
+            "max": 80,
+            "step": 1,
+            "unit": "%",
+            "hint": "Used only when the rule is Custom"
+          },
+          {
+            "key": "wantsPct",
+            "label": "Wants %",
+            "type": "range",
+            "default": 30,
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "unit": "%",
+            "hint": "Used only when the rule is Custom"
+          },
+          {
+            "key": "housingCost",
+            "label": "Housing cost",
+            "type": "number",
+            "default": 1450,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Rent or mortgage + tax + insurance"
+          },
+          {
+            "key": "minimumSavings",
+            "label": "Minimum savings goal",
+            "type": "number",
+            "default": 400,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Monthly amount you do not want to fall below"
+          },
+          {
+            "key": "aggressiveSavings",
+            "label": "Shift 5% more to savings",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Moves five points from wants to savings when wants stay at 5% or above."
+          }
+        ],
+        "compute": "var income=Math.max(0,Number(v.monthlyIncome));var map={'50-30-20':[50,30,20],'60-20-20':[60,20,20],'70-20-10':[70,20,10]};var needs,wants,savings;if(v.method!=='custom'&&map[v.method]){needs=map[v.method][0];wants=map[v.method][1];savings=map[v.method][2];}else{needs=Math.min(80,Math.max(0,Number(v.needsPct)));wants=Math.min(60,Math.max(0,Number(v.wantsPct)));savings=Math.max(0,100-needs-wants);}if(v.aggressiveSavings){var shift=Math.min(5,Math.max(0,wants-5));wants-=shift;savings+=shift;}var needsBudget=income*needs/100,wantsBudget=income*wants/100,savingsBudget=income*savings/100;var housing=Math.max(0,Number(v.housingCost));var housingPct=income>0?housing/income*100:0;var housingGap=housing-needsBudget;var annualSavings=savingsBudget*12;return {needsBudget:needsBudget,wantsBudget:wantsBudget,savingsBudget:savingsBudget,annualSavings:annualSavings,housingPct:housingPct,housingGap:housingGap,needsPct:needs,wantsPct:wants,savingsPct:savings};",
+        "results": [
+          {
+            "key": "savingsBudget",
+            "label": "Savings budget",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Monthly amount for savings and extra debt payoff"
+          },
+          {
+            "key": "needsBudget",
+            "label": "Needs budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Essential living costs"
+          },
+          {
+            "key": "wantsBudget",
+            "label": "Wants budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Optional spending"
+          },
+          {
+            "key": "annualSavings",
+            "label": "Annual savings",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Savings budget × 12"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "needsPct",
+            "label": "Needs share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "wantsPct",
+            "label": "Wants share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "savingsPct",
+            "label": "Savings share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "housingPct",
+            "label": "Housing as share of income",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "housingGap",
+            "label": "Housing vs needs budget",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "annualSavings",
+            "label": "Annual savings",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.housingGap > 0",
+            "level": "warn",
+            "text": "Housing alone is above the needs budget. Either move to a higher-needs split or review housing and other essential costs before the plan starts."
+          },
+          {
+            "when": "v.monthlyIncome > 0 && m.savingsBudget < Math.max(0, Number(v.minimumSavings))",
+            "level": "warn",
+            "text": "The savings share falls below your minimum goal. Increase the savings percentage, reduce wants or lower the fixed target if it is not realistic yet."
+          },
+          {
+            "when": "m.housingPct > 35",
+            "level": "warn",
+            "text": "Housing is above 35% of take-home income. That is a tight load; build a larger cash buffer and keep wants low until income rises or housing changes."
+          },
+          {
+            "when": "m.annualSavings > 0",
+            "level": "ok",
+            "text": "A consistent savings amount matters more than a perfect split. Automate the transfer on payday so the savings share leaves before flexible spending."
+          }
+        ],
+        "copy": {
+          "title": "FLOWCUSHION — BUDGET SPLIT",
+          "lines": [
+            "Income: {monthlyIncome}/month · rule: {method}",
+            "Split: {needsPct}% needs · {wantsPct}% wants · {savingsPct}% savings",
+            "Needs: {needsBudget} · Wants: {wantsBudget} · Savings: {savingsBudget}",
+            "Housing: {housingCost} ({housingPct}% of income) · housing gap: {housingGap}",
+            "Annual savings at this split: {annualSavings}"
+          ],
+          "footer": "A starting rule, not a verdict. Adjust the split to your housing, obligations and goals."
+        }
+      }
+    },
+    {
+      "slug": "emergency-runway-calculator",
+      "name": "Household Emergency Runway Calculator",
+      "navLabel": "Emergency Runway Calculator",
+      "navHint": "Months covered and target gap",
+      "cardTitle": "Household Emergency Runway Calculator",
+      "cardDescription": "See how many months your savings cover essentials, optional spending and a temporary income floor, then size the gap to your target.",
+      "cardCta": "Check your runway",
+      "icon": "gauge",
+      "seoTitle": "Household Emergency Runway Calculator (Free) | FlowCushion",
+      "seoDescription": "Free emergency runway calculator: see how many months your savings last after essentials, optional spending and temporary income, and how much to save to hit your target.",
+      "eyebrow": "Free runway tool",
+      "heroTitle": "Household Emergency Runway Calculator",
+      "heroLead": "Turn your savings balance into months of coverage — and see the gap to your target.",
+      "metaPills": [
+        "No sign-up",
+        "Runway + top-up",
+        "Works on mobile"
+      ],
+      "intro": "An emergency fund is easier to plan when it is measured in months instead of a round number. This calculator converts your savings into a runway based on essentials, optional spending and any temporary income, then sizes the monthly top-up needed to reach your target.",
+      "formulaTitle": "The emergency runway formula",
+      "formulaLead": "Runway is the number of months your savings can cover spending. Temporary income lowers the monthly draw until it ends; optional spending can be trimmed to extend the runway.",
+      "formulas": [
+        {
+          "label": "Monthly burn",
+          "code": "Essentials + (Optional if included)",
+          "note": "Essentials should include housing, food, utilities, insurance, transport and minimum debt payments."
+        },
+        {
+          "label": "Net draw during income",
+          "code": "max(0, Monthly burn − Temporary income)",
+          "note": "The part of each month that savings must cover while temporary income lasts."
+        },
+        {
+          "label": "Runway",
+          "code": "Income months + Remaining savings ÷ Monthly burn",
+          "note": "After temporary income ends, savings cover the full burn. If income covers the burn, only the remaining months matter."
+        },
+        {
+          "label": "Target gap",
+          "code": "max(0, Target months × Monthly burn − Savings − Income × Income months)",
+          "note": "The extra savings needed to reach the target, counting temporary income."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Monthly burn",
+            "$3,250 essentials + $650 optional",
+            "$3,900"
+          ],
+          [
+            "Temporary income",
+            "$1,200 for 3 months",
+            "$1,200 / month"
+          ],
+          [
+            "Net draw during income",
+            "$3,900 − $1,200",
+            "$2,700 / month"
+          ],
+          [
+            "Savings after income phase",
+            "$14,000 − ($2,700 × 3)",
+            "$5,900"
+          ],
+          [
+            "Runway",
+            "3 + $5,900 ÷ $3,900",
+            "4.5 months"
+          ],
+          [
+            "Six-month target",
+            "$3,900 × 6",
+            "$23,400"
+          ],
+          [
+            "Target gap",
+            "$23,400 − $14,000 − $3,600",
+            "$5,800"
+          ],
+          [
+            "Top-up over 6 months",
+            "$5,800 ÷ 6",
+            "$967 / month"
+          ]
+        ]
+      },
+      "howToTitle": "How to size an emergency fund for a variable income",
+      "steps": [
+        "Start with monthly essentials, not total spending: housing, food, utilities, insurance, transport, minimum debt payments and essential care.",
+        "Add optional spending only if you want a runway that preserves your current lifestyle; removing it shows a leaner, longer runway.",
+        "Include any guaranteed temporary income, such as severance, a notice period or a confirmed short contract, with the number of months it lasts.",
+        "Compare the runway with a target of three to six months for stable income, or longer when income is commission-based, seasonal or freelance.",
+        "If there is a gap, divide it by a realistic number of months and automate that top-up before flexible spending."
+      ],
+      "notes": [
+        {
+          "heading": "What counts as an emergency fund",
+          "body": "Keep the emergency fund in cash or a readily accessible savings account. Investments that can drop when you need them are not a reliable first layer. The runway calculator counts liquid savings; credit limits and retirement accounts are not included because borrowing or selling at a bad moment changes the cost of the emergency."
+        },
+        {
+          "heading": "Runway is not the same as a target",
+          "body": "A round target such as three months of expenses is easy to remember, but your actual runway depends on the income you have during the disruption and the spending you keep. If a severance covers two months, or if you can cut optional spending, the same savings balance buys more time. Recalculate both the lean and current-lifestyle versions."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many months of expenses should I keep in an emergency fund?",
+          "a": "Three to six months of essential expenses is a common starting point for stable salaried income. Freelancers, commission earners, single-income households and people with health or job volatility often aim for six to twelve months. The right number is one that lets you cover essentials without high-interest debt."
+        },
+        {
+          "q": "Should the runway include optional spending?",
+          "a": "You can choose. Including optional spending shows how long your current lifestyle can continue; excluding it shows a leaner essentials-only runway. Looking at both is useful because optional spending is often the first thing reduced in a long disruption."
+        },
+        {
+          "q": "Does temporary income count as runway?",
+          "a": "Yes, for the months it is actually guaranteed and lasts. The calculator reduces the monthly draw on savings while that income is active, then returns to the full burn after it ends. Do not count uncertain income, such as hope for new clients, in the base runway."
+        }
+      ],
+      "calc": {
+        "title": "Household Emergency Runway Calculator",
+        "subtitle": "Savings, expenses, temporary income and target months.",
+        "kicker": "Runway",
+        "note": "Runway uses liquid savings only. Temporary income reduces the draw while it lasts; optional spending can be excluded for a leaner view.",
+        "presets": [
+          {
+            "key": "salaried-pause",
+            "label": "Salaried · 3-month package",
+            "values": {
+              "liquidSavings": 14000,
+              "monthlyEssentials": 3250,
+              "monthlyOptional": 650,
+              "guaranteedIncomeMonthly": 1200,
+              "guaranteedIncomeMonths": 3,
+              "targetMonths": 6,
+              "includeOptional": true
+            }
+          },
+          {
+            "key": "freelance-dry-spell",
+            "label": "Freelance dry spell",
+            "values": {
+              "liquidSavings": 21000,
+              "monthlyEssentials": 3800,
+              "monthlyOptional": 900,
+              "guaranteedIncomeMonthly": 0,
+              "guaranteedIncomeMonths": 0,
+              "targetMonths": 9,
+              "includeOptional": true
+            }
+          },
+          {
+            "key": "dual-income-medical",
+            "label": "Dual income · one stops",
+            "values": {
+              "liquidSavings": 18000,
+              "monthlyEssentials": 4300,
+              "monthlyOptional": 800,
+              "guaranteedIncomeMonthly": 2600,
+              "guaranteedIncomeMonths": 6,
+              "targetMonths": 6,
+              "includeOptional": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "liquidSavings",
+            "label": "Liquid savings",
+            "type": "number",
+            "default": 14000,
+            "min": 0,
+            "step": 500,
+            "prefix": "$"
+          },
+          {
+            "key": "monthlyEssentials",
+            "label": "Monthly essentials",
+            "type": "number",
+            "default": 3250,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "monthlyOptional",
+            "label": "Monthly optional spending",
+            "type": "number",
+            "default": 650,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "guaranteedIncomeMonthly",
+            "label": "Temporary income / month",
+            "type": "number",
+            "default": 1200,
+            "min": 0,
+            "step": 100,
+            "prefix": "$",
+            "hint": "Severance, notice period or confirmed contract"
+          },
+          {
+            "key": "guaranteedIncomeMonths",
+            "label": "Temporary income lasts",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 24,
+            "step": 1,
+            "unit": "mo"
+          },
+          {
+            "key": "targetMonths",
+            "label": "Target runway",
+            "type": "range",
+            "default": 6,
+            "min": 1,
+            "max": 18,
+            "step": 1,
+            "unit": "mo"
+          },
+          {
+            "key": "includeOptional",
+            "label": "Include optional spending",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Uncheck to see a leaner essentials-only runway."
+          }
+        ],
+        "compute": "var savings=Math.max(0,Number(v.liquidSavings)),ess=Math.max(0,Number(v.monthlyEssentials)),opt=Math.max(0,Number(v.monthlyOptional));var burn=ess+(v.includeOptional?opt:0);var income=Math.max(0,Number(v.guaranteedIncomeMonthly));var incomeMonths=Math.max(0,Math.round(Number(v.guaranteedIncomeMonths)));var netDuring=Math.max(0,burn-income);var runway;if(burn<=0){runway=0;}else if(netDuring<=0){runway=incomeMonths+(savings/burn);}else{var after=savings-netDuring*incomeMonths;runway=after>=0?incomeMonths+after/burn:savings/netDuring;}var noIncomeRunway=burn>0?savings/burn:0;var target=Math.max(1,Number(v.targetMonths));var gap=Math.max(0,target*burn-savings-income*incomeMonths);var topUp=gap>0?gap/6:0;return {runwayMonths:runway,noIncomeRunway:noIncomeRunway,targetGap:gap,monthlyTopUp:topUp,monthlyBurn:burn,netDrawDuringIncome:netDuring,targetSavings:target*burn,incomeResource:income*incomeMonths,leanRunway:ess>0?savings/ess:0};",
+        "results": [
+          {
+            "key": "runwayMonths",
+            "label": "Months of coverage",
+            "format": "number",
+            "digits": 1,
+            "sub": "Savings, temporary income and monthly burn"
+          },
+          {
+            "key": "noIncomeRunway",
+            "label": "Runway with no income",
+            "format": "number",
+            "digits": 1,
+            "sub": "Savings divided by monthly burn"
+          },
+          {
+            "key": "targetGap",
+            "label": "Target gap",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Extra savings needed to reach the target"
+          },
+          {
+            "key": "monthlyTopUp",
+            "label": "Six-month top-up",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Gap spread over six months"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "monthlyBurn",
+            "label": "Monthly burn",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "netDrawDuringIncome",
+            "label": "Net draw during income",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "targetSavings",
+            "label": "Target savings",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "incomeResource",
+            "label": "Temporary income counted",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "targetGap",
+            "label": "Target gap",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "leanRunway",
+            "label": "Essentials-only runway",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.runwayMonths > 0 && m.runwayMonths < v.targetMonths",
+            "level": "warn",
+            "text": "Runway is below your target. Close the gap with a monthly top-up or trim optional spending until income is more certain."
+          },
+          {
+            "when": "m.runwayMonths < 3",
+            "level": "warn",
+            "text": "Less than three months of coverage. Treat the emergency fund as the first savings priority before new optional commitments."
+          },
+          {
+            "when": "v.includeOptional",
+            "level": "info",
+            "text": "Optional spending is included. Uncheck the box to see an essentials-only runway and compare the two."
+          },
+          {
+            "when": "m.runwayMonths >= v.targetMonths",
+            "level": "ok",
+            "text": "You are at or above your target runway. Keep the fund in an accessible account and review the target when expenses change."
+          }
+        ],
+        "copy": {
+          "title": "FLOWCUSHION — EMERGENCY RUNWAY",
+          "lines": [
+            "Liquid savings: {liquidSavings}",
+            "Monthly burn: {monthlyBurn} (essentials {monthlyEssentials} + optional {monthlyOptional}, included: {includeOptional})",
+            "Temporary income: {guaranteedIncomeMonthly}/month for {guaranteedIncomeMonths} months",
+            "Runway: {runwayMonths} months · essentials-only runway: {leanRunway} months",
+            "Target: {targetMonths} months = {targetSavings}",
+            "Gap: {targetGap} · six-month top-up: {monthlyTopUp}/month"
+          ],
+          "footer": "Planning estimate only. Keep emergency savings accessible and review the target when fixed costs change."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "variable income budget calculator",
+    "sinking fund calculator for annual bills",
+    "irregular income budget spreadsheet",
+    "needs wants savings budget calculator",
+    "emergency fund runway calculator",
+    "monthly budget template for freelancers",
+    "annual bills sinking fund template",
+    "budget for commission income households",
+    "household cash flow buffer calculator",
+    "irregular expense budget planner",
+    "how to budget with unpredictable income",
+    "emergency runway months calculator",
+    "50 30 20 budget calculator irregular income",
+    "seasonal income budget template",
+    "bill sinking fund monthly amount"
+  ],
+  "guides": [
+    "variable-income-baseline-budget",
+    "sinking-fund-irregular-bills"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "flowcushion",
+  "siteId": "G04-flowcushion",
+  "brandName": "FlowCushion",
+  "tagline": "Variable-Income Budget & Irregular Bills Planner",
+  "niche": "households managing variable income and irregular bills",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/flowcushion",
+  "ga4MeasurementId": "",
+  "productName": "Variable-Income Monthly Budget Kit",
+  "productShortName": "Variable Income Budget Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_7A8i2KQJYJXdH6Ea4uh0sb",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "swiss-clean",
+  "heroImage": "/images/flowcushion-hero.jpg",
+  "guideSlugs": [
+    "variable-income-baseline-budget",
+    "sinking-fund-irregular-bills"
+  ],
+  "tools": [
+    "/tools/baseline-budget-calculator/",
+    "/tools/sinking-fund-calculator/",
+    "/tools/budget-split-calculator/",
+    "/tools/emergency-runway-calculator/"
+  ],
+  "theme": {
+    "bg": "#F7F9FC",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#2563EB",
+    "accent_soft": "#DBEAFE",
+    "secondary": "#059669"
+  }
+}
