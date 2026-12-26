@@ -1,6 +1,6 @@
 ---
-title: "Sinking Fund Monthly Contribution Worksheet Step"
-seoTitle: "Sinking Fund Monthly Contribution Worksheet Step"
+title: "Sinking Fund Monthly Contribution Worksheet: Step-by-Step Guide"
+seoTitle: "Sinking Fund Monthly Contribution Worksheet | FlowCushion"
 description: "Irregular expenses like car registration, holiday travel, annual software renewals, and home insurance feel like emergencies only when you forget to save..."
 keyword: "sinking fund monthly contribution worksheet"
 publishDate: 2026-12-26
@@ -22,7 +22,7 @@ Irregular expenses like car registration, holiday travel, annual software renewa
 
 <figure class="guide-figure">
   <img src="/images/guides/sinking-fund-monthly-contribution-worksheet-step-chart.svg" alt="Sinking Fund Monthly Contribution Worksheet Step: sinking fund monthly contribution worksheet benchmark infographic" loading="lazy" width="1200" height="640" />
-  <figcaption>Sinking Fund Monthly Contribution Worksheet Step</figcaption>
+  <figcaption>Sinking Fund Monthly Contribution Worksheet: Step-by-Step Guide</figcaption>
 </figure>
 
 
